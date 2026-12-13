@@ -1,0 +1,14 @@
+{
+  "name": "hoi-bai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web hỏi bài có AI tích hợp: giải chi tiết, gợi ý từng bước, chấm bài làm.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
